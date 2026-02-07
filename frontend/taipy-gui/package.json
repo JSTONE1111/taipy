@@ -122,7 +122,7 @@
     "typedoc": "^0.28.1",
     "typedoc-plugin-markdown": "^4.5.2",
     "typescript": "^5.7.2",
-    "webpack": "^5.61.0",
+    "webpack": "^5.105.0",
     "webpack-cli": "^6.0.1"
   }
 }
